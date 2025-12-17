@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AHF India Cares – HIV & Syphilis Entry Sheet</title>
+
+<style>
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background:#0b1220;
+  color:#eaf0ff;
+}
+.container{
+  max-width:980px;
+  margin:auto;
+  padding:16px 14px 90px;
+}
+h1{font-size:18px;margin:0}
+h2{font-size:15px;margin:0 0 10px}
+.sub{font-size:13px;color:#9fb0d9;margin:6px 0 14px}
+.card{
+  background:#121a2b;
+  border-radius:14px;
+  padding:14px;
+  margin-bottom:14px;
+  border:1px solid rgba(255,255,255,.1);
+}
+.row{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+  margin-bottom:10px;
+}
+@media(min-width:700px){
+  .row.two{grid-template-columns:1fr 1fr}
+}
+label{
+  font-size:12px;
+  color:#9fb0d9;
+  display:block;
+  margin-bottom:4px;
+}
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,.15);
+  background:#0f172a;
+  color:#fff;
+}
+textarea{min-height:70px}
+.hidden{display:none}
+
+.footer{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:#070c16;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+.footer-bar{
+  max-width:980px;
+  margin:auto;
+  padding:10px;
+  display:flex;
+  gap:10px;
+  justify-content:flex-end;
+}
+button{
+  padding:10px 14px;
+  border-radius:10px;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+}
+.primary{background:#5eead4;color:#052018}
+.secondary{background:#1e293b;color:#fff}
+.danger{background:#3f1f2a;color:#ffb3c1}
+pre{
+  background:#020617;
+  padding:10px;
+  border-radius:10px;
+  font-size:12px;
+  overflow:auto;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>AHF India Cares – HIV Testing Initiative</h1>
+<div class="sub">HIV & Syphilis Entry Sheet</div>
+
+<form id="entryForm">
+
+<!-- HIV STATUS -->
+<div class="card">
+<h2>A. Current HIV Status</h2>
+
+<div class="row two">
+<div>
+<label>Previous HIV Tested</label>
+<select id="prevHIV">
+<option value="">Select</option>
+<option>Yes</option>
+<option>No</option>
+</select>
+</div>
+
+<div id="prevResultBox" class="hidden">
+<label>Result</label>
+<select>
+<option value="">Select</option>
+<option>R</option>
+<option>NR</option>
+<option>Don’t Know</option>
+</select>
+</div>
+</div>
+
+<div class="row two">
+<div>
+<label>Date of previous testing</label>
+<input type="date">
+</div>
+<div>
+<label>Is in Window Period</label>
+<select>
+<option value="">Select</option>
+<option>Yes</option>
+<option>No</option>
+<option>Unclear</option>
+</select>
+</div>
+</div>
+
+<div class="row two">
+<div>
+<label>Sexual Orientation</label>
+<input type="text">
+</div>
+<div>
+<label>Last Unsafe Sex</label>
+<select>
+<option value="">Select</option>
+<option>Within 30 days</option>
+<option>Within 60 days</option>
+<option>Within 90 days</option>
+<option>Over 90 days</option>
+</select>
+</div>
+</div>
+
+<div class="row two">
+<div>
+<label>Number of Partners</label>
+<input type="number">
+</div>
+<div>
+<label>Condom Usage</label>
+<select>
+<option value="">Select</option>
+<option>Always</option>
+<option>Sometimes</option>
+<option>Never</option>
+</select>
+</div>
+</div>
+
+<div class="row">
+<label>Main reason for HIV testing</label>
+<input type="text">
+</div>
+
+<div class="row">
+<label>Testing outcome by Key/Vulnerable Population</label>
+<input type="text">
+</div>
+</div>
+
+<!-- CLIENT DETAILS -->
+<div class="card">
+<h2>Client Details</h2>
+
+<div class="row two">
+<div><label>In partnership with</label><input></div>
+<div><label>Consent book serial no</label><input></div>
+</div>
+
+<div class="row two">
+<div><label>Date of HIV testing</label><input type="date"></div>
+<div><label>PID No</label><input></div>
+</div>
+
+<div class="row two">
+<div><label>Name</label><input></div>
+<div><label>F / H / G / M / W / I</label><input></div>
+</div>
+
+<div class="row two">
+<div><label>Age</label><input type="number"></div>
+<div><label>Sex</label>
+<select><option>M</option><option>F</option><option>TG</option></select>
+</div>
+</div>
+
+<div class="row two">
+<div><label>Education</label><input></div>
+<div><label>Marital Status</label>
+<select><option>Married</option><option>Unmarried</option></select>
+</div>
+</div>
+
+<div class="row">
+<label>Address</label>
+<textarea></textarea>
+</div>
+
+<div class="row two">
+<div>
+<label>Is Partner Tested</label>
+<select>
+<option>Yes</option><option>No</option><option>Not Applicable</option>
+</select>
+</div>
+<div><label>Date of entry</label><input type="date"></div>
+</div>
+
+<div class="row two">
+<div><label>Time of entry</label><input type="time"></div>
+<div><label>Contact number 1</label><input></div>
+</div>
+
+<div class="row two">
+<div><input placeholder="Contact number 2"></div>
+<div><input placeholder="Contact number 3"></div>
+</div>
+
+<div class="row two">
+<div><input placeholder="Contact number 4"></div>
+<div><input placeholder="Contact number 5"></div>
+</div>
+</div>
+
+<!-- SYPHILIS -->
+<div class="card">
+<h2>B. Current Syphilis Status</h2>
+
+<div class="row two">
+<div>
+<label>Previous Syphilis Tested</label>
+<select>
+<option>Yes</option><option>No</option>
+</select>
+</div>
+<div>
+<label>Date of previous testing</label>
+<input type="date">
+</div>
+</div>
+
+<div class="row">
+<label>Ever had genital/anal swelling or rash?</label>
+<select><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="row">
+<label>Ever treated for syphilis?</label>
+<select id="syphTreat"><option>Yes</option><option>No</option></select>
+</div>
+
+<div id="syphFollow" class="row hidden">
+<label>Unsafe sex after completion of treatment?</label>
+<select><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="row two">
+<div>
+<label>First test result – Syphilis</label>
+<select>
+<option>Reactive</option>
+<option>Non-Reactive</option>
+<option>Indeterminate</option>
+</select>
+</div>
+<div>
+<label>Data entered by</label>
+<input>
+</div>
+</div>
+
+<div class="row">
+<label>Data entry code</label>
+<input>
+</div>
+</div>
+
+</form>
+
+<pre id="preview">Preview JSON will appear here</pre>
+
+</div>
+
+<div class="footer">
+<div class="footer-bar">
+<button class="secondary" onclick="preview()">Preview</button>
+<button class="danger" onclick="clearForm()">Clear</button>
+<button class="primary" onclick="window.print()">Print</button>
+</div>
+</div>
+
+<script>
+const prevHIV = document.getElementById('prevHIV');
+const prevResultBox = document.getElementById('prevResultBox');
+prevHIV.onchange=()=>prevResultBox.classList.toggle('hidden',prevHIV.value!=="Yes");
+
+const syphTreat=document.getElementById('syphTreat');
+const syphFollow=document.getElementById('syphFollow');
+syphTreat.onchange=()=>syphFollow.classList.toggle('hidden',syphTreat.value!=="Yes");
+
+function preview(){
+  const data={};
+  document.querySelectorAll('input,select,textarea').forEach(e=>{
+    if(e.previousElementSibling?.innerText)
+      data[e.previousElementSibling.innerText]=e.value;
+  });
+  document.getElementById('preview').innerText=JSON.stringify(data,null,2);
+}
+function clearForm(){
+  document.getElementById('entryForm').reset();
+  document.getElementById('preview').innerText='';
+}
+</script>
+
+</body>
+</html>
